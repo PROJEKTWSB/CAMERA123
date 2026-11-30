@@ -26,7 +26,7 @@ JAK URUCHOMIC?
    C:\Users\slaza\ZPW-KON02\wyniki
 
 WAZNE
-- HOG + SVM wykrywa glownie pelne sylwetki ludzi (nie same twarze).
+
 - Przy kamerze laptopa pokazujacej tylko glowe i tors wyniki 0 sa mozliwe.
 - Wykrycia moga byc falszywe: np. 2 ramki nie gwarantuja 2 prawdziwych osob.
 - Aby przetestowac na fotografii, mozna uzyc:
